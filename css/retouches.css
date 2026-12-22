@@ -1,0 +1,116 @@
+/*
+ * Retouches de mise en page du site du Marché de la Chomette (décembre 2026).
+ * Ce fichier complète css/aapp.min.css, qui doit être chargé avant lui.
+ */
+
+/* ---------- Cartes (programme et producteurs) : nom visible sous la photo ---------- */
+
+.prodfolio .prodfolio-item {
+  overflow: visible;
+  border-radius: 0;
+}
+
+.prodfolio .prodfolio-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 900 / 650;   /* toutes les photos à la même hauteur */
+  object-fit: cover;
+  border-radius: .25rem;
+  transition: transform .2s ease-in-out, box-shadow .2s ease-in-out;
+}
+
+.prodfolio .prodfolio-item:hover img {
+  transform: translateY(-4px);
+  box-shadow: 0 .75rem 1.5rem rgba(0, 0, 0, .18);
+}
+
+.prodfolio .legende {
+  margin: .9rem 0 0;
+  text-align: center;
+  font-family: "Merriweather Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  line-height: 1.35;
+  color: #212529;
+  transition: color .2s ease-in-out;
+}
+
+.prodfolio .legende .date {
+  display: block;
+  margin-bottom: .2rem;
+  font-size: .8rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #f4623a;
+}
+
+.prodfolio .prodfolio-item:hover .legende {
+  color: #f4623a;
+}
+
+/* ---------- Le marché : catégories de producteurs ---------- */
+
+#marches .categorie {
+  margin-top: 4.5rem;
+}
+
+#marches .categorie h3 {
+  margin-bottom: 0;
+  font-size: 1.45rem;
+}
+
+#marches .categorie hr.divider {
+  max-width: 2.5rem;
+}
+
+/* ---------- Contact : adresse et Facebook côte à côte ---------- */
+
+#contact {
+  padding-bottom: 6rem;
+}
+
+#contact .contact-lien {
+  display: inline-block;
+  color: #6c757d;
+  text-decoration: none;
+}
+
+#contact .contact-lien span {
+  display: block;
+  color: #f4623a;
+}
+
+#contact .contact-lien:hover i {
+  color: #f4623a;
+}
+
+#contact .contact-lien:hover span {
+  text-decoration: underline;
+}
+
+/* ---------- Pied de page ---------- */
+
+.pied-de-page {
+  padding: 2rem 0;
+  background-color: #f8f9fa;
+}
+
+.pied-de-page img {
+  width: 56px;
+  height: auto;
+}
+
+.pied-de-page p {
+  margin: .5rem 0 0;
+  font-family: "Merriweather Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: .9rem;
+  color: #6c757d;
+}
+
+/* ---------- Divers ---------- */
+
+/* lien téléphone dans le bandeau orange de l'association (sans coupure en fin de ligne) */
+#asso a.text-white {
+  white-space: nowrap;
+  text-decoration: underline;
+}
